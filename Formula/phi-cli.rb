@@ -8,8 +8,8 @@
 class PhiCli < Formula
   desc "Command-line automation for the Phi Browser app"
   homepage "https://github.com/phibrowser/phibrowser-cli"
-  url "https://registry.npmjs.org/@phibrowser/cli/-/cli-0.4.0.tgz"
-  sha256 "904711d5b0042d53d0d51437536b5b443e23b04d444de7297cd3246203bc69a6"
+  url "https://registry.npmjs.org/@phibrowser/cli/-/cli-0.5.0.tgz"
+  sha256 "5af8862bce7f3025532a0f799e0f91f274665e9891bd7e5168af1b031d409ec7"
   license "Apache-2.0"
 
   # The CLI drives the Phi Browser macOS app over its app-owned Unix socket.
