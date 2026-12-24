@@ -1,6 +1,6 @@
 cask "phi" do
-  version "2.22.1,1127"
-  sha256 "12e70d070ef51fce7c55bc4f007ab6b8f333ed161f90a98d70e4926008b955d1"
+  version "2.23.0,1145"
+  sha256 "7aacadbfaed936a0e15693e58ce7a76f73e7de319914940f8aeec279b8c0f93b"
 
   url "https://ota.phibrowser.com/mac-public/releases/Phi_#{version.csv.first}_#{version.csv.second}.zip"
   name "Phi"
